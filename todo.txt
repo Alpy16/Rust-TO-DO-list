@@ -1,0 +1,2 @@
+1|buy milk|false
+2|wash car|true

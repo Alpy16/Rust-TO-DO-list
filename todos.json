@@ -1,0 +1,15 @@
+{
+  "todos": [
+    {
+      "id": 1,
+      "title": "Learn more Rust",
+      "completed": false
+    },
+    {
+      "id": 2,
+      "title": "Start Rucking",
+      "completed": false
+    }
+  ],
+  "next_id": 3
+}
